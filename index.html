@@ -1,211 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vic bites</title>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vic Bites | Taste the Sizzle</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-    <header class="header">
-        <div class="container header-container">
-            <div class="logo">
-                <div class="logo-icon">V</div>
-                <span>Vic bites</span>
-            </div>
-            <nav class="nav">
-                <a href="#menu">Menu</a>
-                <a href="#reviews">Reviews</a>
-                <a href="#location">Location</a>
-            </nav>
-            <a href="tel:1234567890" class="btn btn-primary btn-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                    <path fill-rule="evenodd"
-                        d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
-                </svg>
-                Call Now
-            </a>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header">
+        <div class="container header-content">
+          <a href="#" class="logo">VIC BITES<span class="dot">.</span></a>
+          <nav class="main-nav">
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact" class="btn-primary-small">Order Now</a></li>
+            </ul>
+          </nav>
+          <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
-    </header>
+      </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="container hero-container">
-                <div class="hero-content">
-                    <div class="badge">Open till 11 PM</div>
-                    <h1>Fresh Base.<br><span class="text-grey">Crazy Cheese Pull.</span><br><span
-                            class="text-primary">Pure Burger Love.</span></h1>
-                    <p>Experience the town's finest burger cloud kitchen. From our kitchen to your hands, sizzling hot
-                        and packed with flavor.</p>
-                    <div class="hero-actions">
-                        <a href="#order" class="btn btn-primary">Order Now &toea;</a>
-                        <a href="#menu" class="btn btn-secondary">View Menu</a>
-                    </div>
-                </div>
-                <div class="hero-image-wrapper">
-                    <img src="assets/hero-burger.png" alt="Delicious Burger" class="hero-image">
-                </div>
+      <main>
+        <section id="home" class="hero">
+          <div class="container hero-grid">
+            <div class="hero-text">
+              <span class="subtitle">EST. 2024 • PREMIUM BURGERS</span>
+              <h1>BITE INTO <br><span class="text-highlight">PERFECTION</span></h1>
+              <p>Experience the ultimate flavor explosion. Freshly ground beef, artisan buns, and secret sauces that will leave you craving more.</p>
+              <div class="hero-btns">
+                <a href="#menu" class="btn-primary">View Menu</a>
+                <a href="#about" class="btn-secondary">Our Story</a>
+              </div>
             </div>
-
-            <div class="hero-stats container">
-                <div class="stat-item">
-                    <span>5.0 Rating (5 Reviews)</span>
+            <div class="hero-image">
+              <div class="image-wrapper">
+                <img src="/hero-burger.png" alt="Juicy Gourmet Burger" class="floating-burger">
+                <div class="badge">
+                  <span class="price">$12.99</span>
+                  <span class="label">VIC'S CLASSIC</span>
                 </div>
-                <div class="stat-divider"></div>
-                <div class="stat-item">
-                    <span>$10-$20 / person</span>
-                </div>
+              </div>
             </div>
+          </div>
         </section>
 
-        <!-- Features Section -->
-        <section class="features container">
+        <section class="features">
+          <div class="container">
             <div class="feature-card">
-                <div class="feature-icon icon-fast"></div>
-                <h3>Fast Service</h3>
-                <p>Hot & Ready</p>
+              <div class="icon">🔥</div>
+              <h3>Flame Grilled</h3>
+              <p>Cooked to perfection over open flames for that authentic smoky taste.</p>
             </div>
             <div class="feature-card">
-                <div class="feature-icon icon-dine"></div>
-                <h3>Dine-In</h3>
-                <p>Cozy Ambience</p>
+              <div class="icon">🥬</div>
+              <h3>Fresh Daily</h3>
+              <p>Locally sourced ingredients delivered every morning. No frozen patties.</p>
             </div>
             <div class="feature-card">
-                <div class="feature-icon icon-takeaway"></div>
-                <h3>Takeaway</h3>
-                <p>Secure Packing</p>
+              <div class="icon">🚀</div>
+              <h3>Fast Service</h3>
+              <p>Gourmet quality without the wait. Perfect for your lunch break.</p>
             </div>
-            <div class="feature-card">
-                <div class="feature-icon icon-hygiene"></div>
-                <h3>Hygiene First</h3>
-                <p>Clean Kitchen</p>
-            </div>
+          </div>
         </section>
 
-        <!-- Menu Highlights -->
-        <section id="menu" class="menu-highlights container">
+        <section id="menu" class="menu-highlight">
+          <div class="container">
             <div class="section-header">
-                <h2>Top Picks from the Grill</h2>
-                <p>Hand-formed patties, premium cheddar, and our signature sauce. Taste the difference in every bite.
-                </p>
+              <h2>FAN FAVORITES</h2>
+              <p>Our most loved creations, crafted for the true burger enthusiast.</p>
             </div>
-
             <div class="menu-grid">
-                <!-- Menu Item 1 -->
-                <div class="menu-card">
-                    <img src="assets/menu-1.png" alt="Classic Cheeseburger" class="menu-image">
-                    <div class="menu-content">
-                        <div class="menu-header">
-                            <h3>Classic Cheeseburger</h3>
-                            <span class="badge-sm">Bestseller</span>
-                        </div>
-                        <p class="menu-desc">Juicy beef patty, cheddar cheese, crisp lettuce, tomato, onion, and
-                            pickles.</p>
-                        <div class="menu-footer">
-                            <span class="price">$12.99</span>
-                            <button class="btn-icon-circle">+</button>
-                        </div>
-                    </div>
+              <article class="menu-item">
+                <div class="item-image">
+                  <img src="/hero-burger.png" alt="The Classic Vic">
                 </div>
-
-                <!-- Menu Item 2 -->
-                <div class="menu-card">
-                    <img src="assets/menu-2.png" alt="Spicy Jalapeno" class="menu-image">
-                    <div class="menu-content">
-                        <div class="menu-header">
-                            <h3>Spicy Jalapeno</h3>
-
-                        </div>
-                        <p class="menu-desc">Beef patty loaded with spicy jalapenos, pepper jack cheese, and chipotle
-                            mayo.</p>
-                        <div class="menu-footer">
-                            <span class="price">$14.99</span>
-                            <button class="btn-icon-circle">+</button>
-                        </div>
-                    </div>
+                <div class="item-details">
+                  <div class="item-header">
+                    <h3>The Classic Vic</h3>
+                    <span class="price">$12.99</span>
+                  </div>
+                  <p>Double beef patty, cheddar, caramelized onions, house sauce on brioche.</p>
+                  <button class="add-btn">Add to Order</button>
                 </div>
+              </article>
 
-                <!-- Menu Item 3 -->
-                <div class="menu-card">
-                    <img src="assets/menu-3.png" alt="Crispy Chicken" class="menu-image">
-                    <div class="menu-content">
-                        <div class="menu-header">
-                            <h3>Crispy Chicken</h3>
-                            <span class="badge-sm warn">Must Try</span>
-                        </div>
-                        <p class="menu-desc">Golden fried chicken breast tossed in buffalo sauce doing a little dance.
-                        </p>
-                        <div class="menu-footer">
-                            <span class="price">$11.99</span>
-                            <button class="btn-icon-circle">+</button>
-                        </div>
-                    </div>
+              <article class="menu-item">
+                <div class="item-image">
+                  <img src="/menu-burger.png" alt="Spicy Inferno">
                 </div>
+                <div class="item-details">
+                  <div class="item-header">
+                    <h3>Spicy Inferno</h3>
+                    <span class="price">$14.50</span>
+                  </div>
+                  <p>Pepper jack, roasted jalapeños, spicy chipotle mayo, crispy onions.</p>
+                  <button class="add-btn">Add to Order</button>
+                </div>
+              </article>
+
+              <article class="menu-item">
+                <div class="item-image">
+                  <!-- Using fuzzy matching placeholder since I ran out of quota -->
+                  <div class="placeholder-img" style="background: linear-gradient(45deg, #333, #222); display:flex; align-items:center; justify-content:center; height: 100%; color: #555;">
+                    <span>Fries Image</span>
+                  </div>
+                </div>
+                 <div class="item-details">
+                  <div class="item-header">
+                    <h3>Loaded Fries</h3>
+                    <span class="price">$8.99</span>
+                  </div>
+                  <p>Crispy fries topped with melted cheddar cheese, bacon bits, and scallions.</p>
+                  <button class="add-btn">Add to Order</button>
+                </div>
+              </article>
             </div>
-
-            <div class="center-action">
-                <a href="#" class="view-all-link">View Full Menu &rarr;</a>
-            </div>
+          </div>
         </section>
 
-        <!-- Reviews Section -->
-        <section id="reviews" class="reviews container">
-            <div class="section-header text-left">
-                <h2>Loved by Burger Lovers</h2>
-                <p>Our customers speak for us. 5.0 Star Rating.</p>
-            </div>
-            <div class="reviews-grid">
-                <div class="review-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Fresh buns and amazing juice. Definitely the best cloud kitchen burger in town right now."</p>
-                    <div class="reviewer">
-                        <div class="avatar pink">R</div>
-                        <span>Rohit S.</span>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Awesome taste and food quantity. The Spicy Jalapeno is a must-try. Delivery was super quick!"
-                    </p>
-                    <div class="reviewer">
-                        <div class="avatar blue">A</div>
-                        <span>Amit K.</span>
-                    </div>
-                </div>
-                <div class="review-card">
-                    <div class="stars">★★★★★</div>
-                    <p>"Great packing and takeaway service. Food stayed hot till I reached home. Highly recommended."
-                    </p>
-                    <div class="reviewer">
-                        <div class="avatar green">P</div>
-                        <span>Priya M.</span>
-                    </div>
-                </div>
-            </div>
+        <section id="banner" class="promo-banner">
+          <div class="container banner-content">
+            <h2>HUNGRY YET?</h2>
+            <p>Order online and get 10% off your first pickup.</p>
+            <a href="#" class="btn-primary">Order Pickup</a>
+          </div>
         </section>
+      </main>
 
-        <!-- CTA / Footer Location -->
-        <section id="location" class="location-cta dark-bg">
-            <div class="container location-container">
-                <div class="location-text">
-                    <h2>Visit Vic bites</h2>
-                    <p>Serving hot, fresh burgers in Civil Lines.</p>
-                </div>
-                <div class="location-map">
-                    <div class="map-placeholder">Map Placeholder</div>
-                    <a href="#" class="btn btn-dark-outline">Made in Aura</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <script src="script.js"></script>
-</body>
-
+      <footer>
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <h3>VIC BITES<span class="dot">.</span></h3>
+            <p>Sizzling burgers served with passion.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="#">Burgers</a></li>
+              <li><a href="#">Sides</a></li>
+              <li><a href="#">Drinks</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4>Visit Us</h4>
+            <p>123 Sizzle Street<br>Foodie City, FC 90210</p>
+            <p>hello@vicbites.com</p>
+          </div>
+        </div>
+        <div class="footer-bottom container">
+          <p>&copy; 2024 Vic Bites. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
